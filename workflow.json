@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Voice Call Initiation",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "hotel_concierge_agent",
+      "type": "Agent",
+      "label": "Hotel Concierge Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Voice Response",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "hotel_concierge_agent"
+    },
+    {
+      "source": "hotel_concierge_agent",
+      "target": "output_node"
+    }
+  ]
+}

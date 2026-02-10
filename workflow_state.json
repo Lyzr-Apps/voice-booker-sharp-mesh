@@ -1,0 +1,19 @@
+{
+  "agents": [
+    {
+      "name": "Hotel Concierge Agent",
+      "agent_id": "698ac4dd0e4cf2bf7e7911ec",
+      "type": "voice",
+      "voice_mode": "Inbound",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "voice_config": {
+        "initiator": "human",
+        "message": "Welcome! I'm your personal hotel concierge. I'd love to help you find the perfect stay. Where are you looking to travel?",
+        "language": "English",
+        "voice": "sage"
+      }
+    }
+  ],
+  "workflow_id": "workflow_hotelvoice"
+}
